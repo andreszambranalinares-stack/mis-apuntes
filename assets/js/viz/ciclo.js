@@ -268,6 +268,24 @@ export function barras(el, props = {}) {
 
 // ------------------------------------------------------------ Clasificar (juego)
 const CLASIF = {
+  // Tema 1 de APM
+  autoControl: { cats: ['Automático', 'Controlado'], items: [
+    ['Conducir después de años de práctica', 0, 'Es el ejemplo del tema: tras mucha práctica se conduce sin pensar en cada acción.'],
+    ['Aprender a conducir', 1, 'Tarea nueva: hay que prestar atención consciente a cada paso.'],
+    ['Leer una palabra en tu idioma', 0, 'Con mucha práctica lectora, leer se dispara solo (por eso interfiere en el Stroop).'],
+    ['Resolver un problema que no has visto nunca', 1, 'Tarea nueva y compleja: demanda muchos recursos y atención consciente.'],
+    ['Buscar una letra tras muchísimo entrenamiento', 0, 'Al principio era lenta y costosa; con práctica se automatiza.'],
+    ['Juzgar si "El sol sabe a chocolate" tiene sentido', 1, 'Pide procesamiento profundo: mantiene sus límites aunque se practique.'],
+    ['Seguir los pasos de una receta que haces por primera vez', 1, 'Poco practicada: requiere atención a cada paso.'],
+  ] },
+  volInvol: { cats: ['Voluntaria', 'Involuntaria'], items: [
+    ['Decides centrarte en tu libro aunque te tienten las conversaciones', 0, 'Es intencionada: aumentas a propósito tu consciencia hacia el libro.'],
+    ['Notas el olor del café de alguien mientras estudias', 1, 'No ibas a atenderlo: es consciencia residual de un estímulo secundario.'],
+    ['Escuchar activamente en clase', 0, 'Dirigida de forma consciente y deliberada.'],
+    ['Girar la vista hacia un destello repentino', 1, 'Captada sin intención por algo llamativo o sorprendente.'],
+    ['Repasar a propósito un esquema antes del examen', 0, 'Acto intencionado hacia un estímulo concreto.'],
+    ['Un ruido fuerte e inesperado te hace levantar la vista', 1, 'El estímulo te capta sin que lo busques.'],
+  ] },
   sintomas: { cats: ['Pruebas sólidas: lo causa la transición', 'Hace falta más investigación'], items: [
     ['Bochornos', 0, 'Hay pruebas sólidas: cambios hormonales erráticos afectan a los centros cerebrales de control de la temperatura.'],
     ['Sudoración nocturna', 0, 'Va con los bochornos: pruebas sólidas de que la causa la transición.'],

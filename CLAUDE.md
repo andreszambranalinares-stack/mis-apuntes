@@ -30,7 +30,7 @@ assets/js/viz/index.js     REGISTRO de interactivos (id → módulo)
 assets/js/viz/*.js         interactivos (cerebro, gráficas, juegos, modelos…)
 content/indice.js          REGISTRO del temario (asignaturas → bloques → temas)
 content/atlas.js           regiones cerebrales y redes COMPARTIDAS por todos los temas
-content/<asig>/<bloque>/<tema>/   (apm/b1/t3 · cv/b1/t5)
+content/<asig>/<bloque>/<tema>/   (apm/b1/t1 · apm/b1/t3 · cv/b1/t5)
     tema.js                metadatos + orden de secciones + referencias
     parte-*.js             secciones (bloques de contenido)
     tarjetas.js            tarjetas de repaso
@@ -104,6 +104,10 @@ Cada sección debe terminar con un bloque `esencial`. Usa `trampa` para confusio
   `sentidos`, `mielina`, `menopausia`, `habitos`, `balanzaTH`, `ucv`, `agudoCronico`.
   Reutilizables con datos en el propio módulo: `barras` (`props: { set }`, conjuntos en
   `BARRAS`) y `clasifica` (juego de dos categorías, `props: { set }`, conjuntos en `CLASIF`).
+- Introducción a la atención (`viz/atencion.js`, APM Tema 1): `cuboDimensiones` (cubo 3D),
+  `concepciones` (carrusel 3D), `saliencia`, `lente`, `claridad`, `coctel`,
+  `entradaPrioritaria` (juego), `blickfeld`, `limites`, `dicotomias`, `filtro`, `dividida`,
+  `tiposAtencion`. Los bucles de animación usan `visLoop`: solo corren con el interactivo en pantalla.
 
 Nuevo interactivo: función `export function nombre(el, props) { …; return cleanup }` en
 `assets/js/viz/`, registrarla en `viz/index.js`. Debe: funcionar con toque y teclado, usar
