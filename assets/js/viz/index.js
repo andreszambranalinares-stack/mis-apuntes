@@ -46,6 +46,20 @@ const REG = {
   balanzaTH: ['./ciclo.js', 'balanzaTH'],
   ucv: ['./ciclo.js', 'ucv'],
   agudoCronico: ['./ciclo.js', 'agudoCronico'],
+
+  cuboDimensiones: ['./atencion.js', 'cuboDimensiones'],
+  saliencia: ['./atencion.js', 'saliencia'],
+  lente: ['./atencion.js', 'lente'],
+  concepciones: ['./atencion.js', 'concepciones'],
+  claridad: ['./atencion.js', 'claridad'],
+  coctel: ['./atencion.js', 'coctel'],
+  entradaPrioritaria: ['./atencion.js', 'entradaPrioritaria'],
+  blickfeld: ['./atencion.js', 'blickfeld'],
+  limites: ['./atencion.js', 'limites'],
+  dicotomias: ['./atencion.js', 'dicotomias'],
+  filtro: ['./atencion.js', 'filtro'],
+  dividida: ['./atencion.js', 'dividida'],
+  tiposAtencion: ['./atencion.js', 'tiposAtencion'],
 };
 
 export const VIZ_IDS = Object.keys(REG);
