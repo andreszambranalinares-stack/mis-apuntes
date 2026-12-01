@@ -5,6 +5,7 @@
 // contenido aparece en el menú como hueco reservado.
 // ============================================================================
 import t1 from './apm/b1/t1/tema.js';
+import t2 from './apm/b1/t2/tema.js';
 import t3 from './apm/b1/t3/tema.js';
 import cv5 from './cv/b1/t5/tema.js';
 
@@ -17,7 +18,7 @@ export const ASIGNATURAS = [
     bloques: [
       {
         id: 'b1', num: 'I', nombre: 'Atención', red: 'orient',
-        temas: [t1, t3],
+        temas: [t1, t2, t3],
       },
     ],
   },

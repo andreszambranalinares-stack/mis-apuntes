@@ -60,6 +60,24 @@ const REG = {
   filtro: ['./atencion.js', 'filtro'],
   dividida: ['./atencion.js', 'dividida'],
   tiposAtencion: ['./atencion.js', 'tiposAtencion'],
+
+  familias: ['./variedades.js', 'familias'],
+  ior: ['./variedades.js', 'ior'],
+  sombreado: ['./variedades.js', 'sombreado'],
+  splitSpan: ['./variedades.js', 'splitSpan'],
+  laboratorioFiltros: ['./variedades.js', 'laboratorioFiltros'],
+  diccionario: ['./variedades.js', 'diccionario'],
+  pertinencia: ['./variedades.js', 'pertinencia'],
+  multimodo: ['./variedades.js', 'multimodo'],
+  neisser: ['./variedades.js', 'neisser'],
+  kahneman: ['./variedades.js', 'kahneman'],
+  normanBobrow: ['./variedades.js', 'normanBobrow'],
+  recursosMultiples: ['./variedades.js', 'recursosMultiples'],
+  circadiano: ['./variedades.js', 'circadiano'],
+  expectativa: ['./variedades.js', 'expectativa'],
+  deteccion: ['./variedades.js', 'deteccion'],
+  activacion: ['./variedades.js', 'activacion'],
+  habituacion: ['./variedades.js', 'habituacion'],
 };
 
 export const VIZ_IDS = Object.keys(REG);
