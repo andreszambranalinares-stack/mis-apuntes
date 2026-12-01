@@ -268,6 +268,25 @@ export function barras(el, props = {}) {
 
 // ------------------------------------------------------------ Clasificar (juego)
 const CLASIF = {
+  // Tema 2 de APM
+  t2Criticas: { cats: ['Crítica organicista', 'Crítica mecanicista'], items: [
+    ['No existe un órgano único que haga de compuerta', 0, 'Objeta la reificación anatómica del filtro.'],
+    ['El filtro es una metáfora funcional, un bloque de la arquitectura', 0, 'No implica un sustrato anatómico singular y localizado.'],
+    ['Los límites de capacidad emergen en redes distribuidas', 0, 'Por ejemplo, entre identificación, mantenimiento y respuesta.'],
+    ['La mente aparece como pasiva, dominada por la señal entrante', 1, 'Es el núcleo de la crítica mecanicista.'],
+    ['Se descuidó el control top-down: metas, expectativas y conocimiento', 1, 'Los primeros modelos se centraron en rasgos físicos.'],
+    ['Norman (1968) es una excepción, porque incluía la pertinencia', 1, 'Su modelo ya ponderaba metas y expectativas.'],
+  ] },
+  t2AutoControl: { cats: ['Automático', 'Controlado'], items: [
+    ['Leer la palabra en una tarea Stroop', 0, 'La lectura está muy automatizada y se impone sola.'],
+    ['Nombrar el color de la tinta en un ensayo incongruente', 1, 'Hay que inhibir la respuesta dominante: exige control.'],
+    ['Responder ante una situación nueva o conflictiva', 1, 'Novedad y conflicto activan los procesos controlados.'],
+    ['Una habilidad muy practicada con relaciones estímulo–respuesta estables', 0, 'Con la práctica se procedimentaliza y cuesta poco.'],
+    ['Tomar una decisión o cambiar de meta', 1, 'Los controlados se activan ante decisiones y cambios de metas.'],
+    ['Un proceso rápido, paralelo y poco consciente', 0, 'Son los rasgos de los automáticos.'],
+    ['Un proceso lento, serial y flexible', 1, 'Son los rasgos de los controlados.'],
+    ['Hacer de otra forma una tarea muy practicada cuando cambian las reglas', 1, 'Aparece el coste de reconducción: el automatismo compite con la nueva pauta.'],
+  ] },
   // Tema 1 de APM
   autoControl: { cats: ['Automático', 'Controlado'], items: [
     ['Conducir después de años de práctica', 0, 'Es el ejemplo del tema: tras mucha práctica se conduce sin pensar en cada acción.'],

@@ -221,9 +221,16 @@
 .card3d.on { opacity: 1; box-shadow: 0 10px 30px -12px var(--c); }
 .card3d small { font: 600 .7rem var(--f-mono); color: var(--muted); }
 @media (min-width: 640px) { .scene3d { --half: 80px; --rad: 175px; height: 240px; } .carrusel { width: 150px; height: 150px; } }
+/* Prisma triangular (Tema 2 APM: familias de modelos): la apotema de un triángulo de lado L es L·0,289 */
+.carrusel.prisma { --rad: 38px; }
+@media (min-width: 640px) { .carrusel.prisma { --rad: 44px; } }
 .chart.big text { font: 600 14px var(--f-body); }
 .chart.big .ttl { font: 700 14px var(--f-body); }
 .chart.big .flow-node text { font-weight: 700; fill: var(--ink); }
 .chart.big .flow-node .sub { font: 400 12px var(--f-body); fill: var(--muted); }
 .chart.big.flow-svg .flow-node text { font-size: 16px; }
 .chart.big.flow-svg .flow-node .sub { font-size: 13px; }
+
+/* SVG del Tema 2 de APM: letra más grande porque en móvil se ven a ~55 % */
+.chart.big.grande text { font-size: 18px; }
+.chart.big.grande .ttl { font-size: 18px; }

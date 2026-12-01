@@ -108,6 +108,11 @@ Cada sección debe terminar con un bloque `esencial`. Usa `trampa` para confusio
   `concepciones` (carrusel 3D), `saliencia`, `lente`, `claridad`, `coctel`,
   `entradaPrioritaria` (juego), `blickfeld`, `limites`, `dicotomias`, `filtro`, `dividida`,
   `tiposAtencion`. Los bucles de animación usan `visLoop`: solo corren con el interactivo en pantalla.
+- Selectiva, dividida y sostenida (`viz/variedades.js`, APM Tema 2): `familias` (prisma 3D),
+  `ior` y `splitSpan`, `sombreado`, `expectativa`, `deteccion` (juegos), `laboratorioFiltros`
+  (`props: { modelo: 'broadbent'|'treisman'|'deutsch'|'norman'|'jh', fijo? }`), `diccionario`,
+  `pertinencia`, `multimodo`, `neisser`, `kahneman`, `normanBobrow`, `recursosMultiples` (cubo 3D),
+  `circadiano`, `activacion`, `habituacion`. Sus SVG llevan la clase `grande` (letra mayor en móvil).
 
 Nuevo interactivo: función `export function nombre(el, props) { …; return cleanup }` en
 `assets/js/viz/`, registrarla en `viz/index.js`. Debe: funcionar con toque y teclado, usar
