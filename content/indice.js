@@ -7,6 +7,7 @@
 import t1 from './apm/b1/t1/tema.js';
 import t2 from './apm/b1/t2/tema.js';
 import t3 from './apm/b1/t3/tema.js';
+import t4 from './apm/b2/t4/tema.js';
 import cv5 from './cv/b1/t5/tema.js';
 
 export const ASIGNATURAS = [
@@ -14,11 +15,15 @@ export const ASIGNATURAS = [
     id: 'apm',
     nombre: 'Atención, percepción y memoria',
     corto: 'APM',
-    colores: [['alerta', 'Alerta'], ['orient', 'Orientación'], ['control', 'Control ejecutivo'], ['consc', 'Consciencia'], ['base', 'Marco general']],
+    colores: [['alerta', 'Alerta'], ['orient', 'Orientación'], ['control', 'Control ejecutivo'], ['consc', 'Consciencia'], ['base', 'Marco general'], ['sensa', 'Sensación y psicofísica'], ['teoria', 'Teorías de la percepción'], ['vision', 'Sistema visual']],
     bloques: [
       {
         id: 'b1', num: 'I', nombre: 'Atención', red: 'orient',
         temas: [t1, t2, t3],
+      },
+      {
+        id: 'b2', num: 'II', nombre: 'Percepción', red: 'teoria',
+        temas: [t4],
       },
     ],
   },

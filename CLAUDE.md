@@ -30,7 +30,7 @@ assets/js/viz/index.js     REGISTRO de interactivos (id → módulo)
 assets/js/viz/*.js         interactivos (cerebro, gráficas, juegos, modelos…)
 content/indice.js          REGISTRO del temario (asignaturas → bloques → temas)
 content/atlas.js           regiones cerebrales y redes COMPARTIDAS por todos los temas
-content/<asig>/<bloque>/<tema>/   (apm/b1/t1 · apm/b1/t3 · cv/b1/t5)
+content/<asig>/<bloque>/<tema>/   (apm/b1/t1 · apm/b1/t2 · apm/b1/t3 · apm/b2/t4 · cv/b1/t5)
     tema.js                metadatos + orden de secciones + referencias
     parte-*.js             secciones (bloques de contenido)
     tarjetas.js            tarjetas de repaso
@@ -52,6 +52,9 @@ Rutas: `#/` · `#/tema/<key>` · `#/tema/<key>/<seccion>` · `#/tarjetas[/<key>[
 | Ciclo vital: sexualidad y reproducción | `repro` (frambuesa) | `red: 'repro'` |
 | Ciclo vital: salud | `salud` (verde hoja) | `red: 'salud'` |
 | Ciclo vital: estrés y emociones | `estres` (siena) | `red: 'estres'` |
+| APM Percepción: sensación y psicofísica | `sensa` (oliva) | `red: 'sensa'` |
+| APM Percepción: teorías de la percepción | `teoria` (índigo) | `red: 'teoria'` |
+| APM Percepción: sistema visual | `vision` (rosa frambuesa) | `red: 'vision'` |
 Para temas nuevos de otra materia (percepción, memoria…) se pueden añadir tokens en
 `base.css` (`:root` + los dos bloques de modo oscuro) y en el selector `[data-red="…"]`.
 Cada asignatura de `content/indice.js` lleva `colores: [[token, etiqueta]]` para la leyenda
@@ -113,6 +116,14 @@ Cada sección debe terminar con un bloque `esencial`. Usa `trampa` para confusio
   (`props: { modelo: 'broadbent'|'treisman'|'deutsch'|'norman'|'jh', fijo? }`), `diccionario`,
   `pertinencia`, `multimodo`, `neisser`, `kahneman`, `normanBobrow`, `recursosMultiples` (cubo 3D),
   `circadiano`, `activacion`, `habituacion`. Sus SVG llevan la clase `grande` (letra mayor en móvil).
+- Bases perceptivas y percepción visual (APM Tema 4): `viz/percepcion.js` → `cicloPerceptivo`,
+  `constancia`, `amodal`, `bucles`, `psicometrica`, `weber` (juego), `dosObservadores`, `teoriasCarrusel`
+  (carrusel 3D), `plantillas`, `rubin`, `leyesGestalt`, `detectorRasgos`, `hipercolumna` (3D), `marr` (3D),
+  `geones` (juego), `redPDP`, `hermann`, `mullerLyer` (juego), `figuraOculta` (juego), `enmascaramiento`
+  (juego), `affordances`; `viz/vision.js` → `transduccion`, `inhibicionRetina`, `quiasma`, `rivalidad`,
+  `conos`, `posimagen` (juego), `contrasteColor`, `movimientoMT` (juego), `mirada` (juego), `viasLesion`.
+  Conjuntos de `clasifica`: `t4FiguraFondo`, `t4Vias`. Atlas: redes `vision`, `que`, `como`, `social` y
+  rutas `vision`, `que`, `como`.
 
 Nuevo interactivo: función `export function nombre(el, props) { …; return cleanup }` en
 `assets/js/viz/`, registrarla en `viz/index.js`. Debe: funcionar con toque y teclado, usar

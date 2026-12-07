@@ -268,6 +268,35 @@ export function barras(el, props = {}) {
 
 // ------------------------------------------------------------ Clasificar (juego)
 const CLASIF = {
+  // Tema 4 de APM
+  t4FiguraFondo: { cats: ['Característica estructural', 'Factor de prominencia'], items: [
+    ['Contornos cerrados y definidos', 0, 'Una silueta clara sobre un fondo desenfocado.'],
+    ['Tamaño relativo menor', 0, 'Una mariposa sobre un cielo amplio.'],
+    ['Convexidad', 0, 'Lo que sobresale, como un botón, frente a lo cóncavo.'],
+    ['Simetría y regularidad', 0, 'Cuadrados, estrellas o rostros frente a fondos irregulares.'],
+    ['Envolvimiento', 0, 'Un texto dentro de un círculo.'],
+    ['Orientación canónica', 0, 'Formas alineadas con la vertical y la horizontal, como una cruz.'],
+    ['Familiaridad o significado', 0, 'Una letra o un rostro frente a formas abstractas.'],
+    ['Contraste diferencial', 1, 'Letras blancas sobre fondo negro.'],
+    ['Densidad cromática', 1, 'Una flor roja sobre un prado verde apagado.'],
+    ['Resalte espacial', 1, 'La figura parece adelantarse hacia quien mira.'],
+    ['Proximidad aparente', 1, 'Un pájaro frente a una montaña.'],
+    ['Codificación en memoria', 1, 'En un cartel se recuerda el logo más que el fondo.'],
+    ['Límites definidos', 1, 'La figura tiene bordes precisos; el fondo no tiene contorno propio.'],
+    ['Orientación con estructuras dominantes', 1, 'Lo que coincide con la vertical y la horizontal destaca más.'],
+  ] },
+  t4Vias: { cats: ['Vía ventral ("qué")', 'Vía dorsal ("dónde/cómo")'], items: [
+    ['Reconocer la cara de una amiga', 0, 'Rostros: temporal inferior y FFA.'],
+    ['Saber que el objeto es una manzana roja', 0, 'Objetos, formas y colores.'],
+    ['Esquivar una pelota que viene hacia ti', 1, 'Acción inmediata ante un cambio inesperado.'],
+    ['Ajustar la mano para coger una taza', 1, 'Análisis visomotor en tiempo real.'],
+    ['Acceso directo a la memoria visual a largo plazo', 0, 'La ventral se apoya en el conocimiento almacenado.'],
+    ['Procesamiento rápido, transitorio y poco consciente', 1, 'Propio de la vía dorsal.'],
+    ['Procesamiento detallado, lento y consciente', 0, 'Propio de la vía ventral.'],
+    ['Su lesión produce ataxia óptica', 1, 'Falla la coordinación de la acción con la vista.'],
+    ['Su lesión produce agnosia visual', 0, 'Falla el reconocimiento, no la interacción.'],
+    ['Se alinea con la teoría ecológica de Gibson', 1, 'Según Norman (2002).'],
+  ] },
   // Tema 2 de APM
   t2Criticas: { cats: ['Crítica organicista', 'Crítica mecanicista'], items: [
     ['No existe un órgano único que haga de compuerta', 0, 'Objeta la reificación anatómica del filtro.'],

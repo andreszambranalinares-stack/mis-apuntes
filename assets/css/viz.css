@@ -234,3 +234,7 @@
 /* SVG del Tema 2 de APM: letra más grande porque en móvil se ven a ~55 % */
 .chart.big.grande text { font-size: 18px; }
 .chart.big.grande .ttl { font-size: 18px; }
+
+/* Tema 4 de APM */
+@keyframes fadeUp { from { opacity: 0; transform: translateY(6px); } }
+@media (prefers-reduced-motion: reduce) { .netchip { animation: none !important; } }

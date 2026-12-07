@@ -30,6 +30,10 @@
   --repro: #B23C78; --repro-ink: #7E2453; --repro-tint: #F4DAE7;
   --salud: #4F8A2A; --salud-ink: #335E18; --salud-tint: #DDEDD2;
   --estres: #A0522D; --estres-ink: #6E3417; --estres-tint: #F1DDD1;
+  /* APM · Percepción */
+  --sensa: #6B7F1A; --sensa-ink: #46550B; --sensa-tint: #E6ECCD;
+  --teoria: #4C51BF; --teoria-ink: #2F338A; --teoria-tint: #DEDFF6;
+  --vision: #C23B6B; --vision-ink: #8A2148; --vision-tint: #F6DAE4;
 
   --ok: #2F7D4A; --ok-tint: #D9EEDF;
   --bad: #B23A2A; --bad-tint: #F5D9D3;
@@ -71,6 +75,9 @@
     --repro: #E37AB0; --repro-ink: #F2B1D2; --repro-tint: #3A1629;
     --salud: #8BC662; --salud-ink: #B9E09C; --salud-tint: #1C2E12;
     --estres: #E08A5E; --estres-ink: #F2B797; --estres-tint: #3A2014;
+    --sensa: #B5C64A; --sensa-ink: #D8E48E; --sensa-tint: #2A300C;
+    --teoria: #8F94F2; --teoria-ink: #C1C4FB; --teoria-tint: #1F2148;
+    --vision: #F06E9A; --vision-ink: #F7A9C3; --vision-tint: #3C1424;
     --ok: #5CC283; --ok-tint: #14301F; --bad: #F0705E; --bad-tint: #3A1913;
     --shadow: 0 1px 0 rgba(0,0,0,.4), 0 10px 30px -14px rgba(0,0,0,.8);
   }
@@ -90,6 +97,9 @@
   --repro: #E37AB0; --repro-ink: #F2B1D2; --repro-tint: #3A1629;
   --salud: #8BC662; --salud-ink: #B9E09C; --salud-tint: #1C2E12;
   --estres: #E08A5E; --estres-ink: #F2B797; --estres-tint: #3A2014;
+  --sensa: #B5C64A; --sensa-ink: #D8E48E; --sensa-tint: #2A300C;
+  --teoria: #8F94F2; --teoria-ink: #C1C4FB; --teoria-tint: #1F2148;
+  --vision: #F06E9A; --vision-ink: #F7A9C3; --vision-tint: #3C1424;
   --ok: #5CC283; --ok-tint: #14301F; --bad: #F0705E; --bad-tint: #3A1913;
   --shadow: 0 1px 0 rgba(0,0,0,.4), 0 10px 30px -14px rgba(0,0,0,.8);
 }
@@ -104,6 +114,9 @@
 [data-red="repro"]   { --accent: var(--repro); --accent-ink: var(--repro-ink); --accent-tint: var(--repro-tint); }
 [data-red="salud"]   { --accent: var(--salud); --accent-ink: var(--salud-ink); --accent-tint: var(--salud-tint); }
 [data-red="estres"]  { --accent: var(--estres); --accent-ink: var(--estres-ink); --accent-tint: var(--estres-tint); }
+[data-red="sensa"]   { --accent: var(--sensa); --accent-ink: var(--sensa-ink); --accent-tint: var(--sensa-tint); }
+[data-red="teoria"]  { --accent: var(--teoria); --accent-ink: var(--teoria-ink); --accent-tint: var(--teoria-tint); }
+[data-red="vision"]  { --accent: var(--vision); --accent-ink: var(--vision-ink); --accent-tint: var(--vision-tint); }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--top-h) + 16px); }

@@ -18,6 +18,11 @@ export const REDES = {
   sal:      { nombre: 'Red de saliencia',            color: 'var(--sal)',     corto: 'Saliencia' },
   gnw:      { nombre: 'Espacio neuronal global (GNW)', color: 'var(--consc)', corto: 'GNW' },
   posterior:{ nombre: '"Zona posterior caliente"',   color: '#9A5FD0',        corto: 'Posterior' },
+  // APM · Percepción (Tema 4)
+  vision:   { nombre: 'Vía visual primaria (ojo → NGL → V1)', color: 'var(--vision)', corto: 'Vía visual' },
+  que:      { nombre: 'Vía ventral · "qué"',          color: '#7B4FC0',        corto: 'Ventral (qué)' },
+  como:     { nombre: 'Vía dorsal · "dónde/cómo"',    color: '#1E9A86',        corto: 'Dorsal (cómo)' },
+  social:   { nombre: 'Percepción social (caras, cuerpos, mirada)', color: '#E08A2E', corto: 'Social' },
 };
 
 export const REGIONES = {
@@ -47,15 +52,15 @@ export const REGIONES = {
     nombre: 'Lóbulo parietal superior', aka: 'LPS · SPL', vista: 'lateral', x: 250, y: 86,
     lugar: 'Lóbulo parietal, parte superior',
     funcion: 'Nodo de la red dorsal: orientación guiada por metas (endógena) y "mapa de prioridad". En alerta, las regiones parietales sostienen una preparación de base y la distribuyen espacialmente (más peso cuando la alerta es exógena).',
-    lesion: 'Dificultad para desplazar y mantener el foco hacia donde marca la meta.',
-    redes: ['orient', 'dorsal', 'alerta', 'control', 'gnw'],
+    lesion: 'Dificultad para desplazar y mantener el foco hacia donde marca la meta. En percepción, las lesiones de la vía dorsal pueden producir ataxia óptica (dificultad para coordinar acciones con la visión).',
+    redes: ['orient', 'dorsal', 'alerta', 'control', 'gnw', 'como'],
   },
   ipl: {
     nombre: 'Parietal inferior · giro angular', aka: 'LPI · corteza parietal posterior', vista: 'lateral', x: 198, y: 176,
     lugar: 'Lóbulo parietal, parte inferior y posterior',
-    funcion: 'Parietal posterior (sobre todo derecho): asociado al DESENGANCHE de la atención. El giro angular es nodo de la red por defecto. Parte del circuito fronto-parietal de alerta y del eje posterior que construye contenidos conscientes.',
+    funcion: 'Parietal posterior (sobre todo derecho): asociado al DESENGANCHE de la atención. El giro angular es nodo de la red por defecto. Parte del circuito fronto-parietal de alerta y del eje posterior que construye contenidos conscientes. En percepción, el parietal posterior es el destino de la vía dorsal ("dónde/cómo"): análisis espacial, direccional y visomotor para guiar la acción.',
     lesion: 'Lesión derecha → heminegligencia del lado izquierdo (fallo de desenganche).',
-    redes: ['orient', 'alerta', 'dmn', 'posterior', 'control'],
+    redes: ['orient', 'alerta', 'dmn', 'posterior', 'control', 'como'],
   },
   tpj: {
     nombre: 'Unión temporoparietal', aka: 'TPJ · temporo-parietal junction', vista: 'lateral', x: 258, y: 230,
@@ -81,9 +86,53 @@ export const REGIONES = {
   octemp: {
     nombre: 'Corteza occipitotemporal', aka: 'vía ventral · temporal inferior', vista: 'lateral', x: 210, y: 300,
     lugar: 'Cara inferior entre lóbulo occipital y temporal',
-    funcion: 'Codifica rasgos y objetos (color, forma). En el GNW, la primera condición para la consciencia es que existan representaciones activas aquí (p. ej., neuronas occipitotemporales que codifican el objeto).',
+    funcion: 'Codifica rasgos y objetos (color, forma). En el GNW, la primera condición para la consciencia es que existan representaciones activas aquí (p. ej., neuronas occipitotemporales que codifican el objeto). En percepción, la vía ventral ("qué") acaba en el lóbulo temporal inferior: reconocimiento de objetos, formas, colores y rostros, con acceso a la memoria visual a largo plazo.',
+    lesion: 'Lesión de la vía ventral → agnosia visual: no se reconocen objetos o caras, aunque se interactúa con ellos con eficacia.',
+    redes: ['posterior', 'que'],
+  },
+
+  // ---- Percepción visual (Tema 4 de APM) ----
+  v1: {
+    nombre: 'V1 · corteza visual primaria', aka: 'corteza estriada · área 17 de Brodmann', vista: 'lateral', x: 100, y: 240,
+    lugar: 'Lóbulo occipital (polo occipital)',
+    funcion: 'Primera estación cortical. Recibe del NGL (canales magnocelular, parvocelular y koniocelular) y mantiene un mapa retinotópico con magnificación cortical de la fóvea. Neuronas con campos receptivos pequeños, selectivas a orientación, frecuencia espacial, contraste y, en menor medida, dirección local y disparidad binocular. Organizada en columnas de orientación y de dominancia ocular (hipercolumnas): detector de contornos y texturas; sus neuronas doble-oponentes detectan bordes de color.',
     lesion: '—',
-    redes: ['posterior'],
+    redes: ['vision', 'que', 'como'],
+  },
+  mt: {
+    nombre: 'MT/V5 · área mediotemporal', aka: 'vía dorsal · movimiento', vista: 'lateral', x: 172, y: 240,
+    lugar: 'Unión occipitotemporal lateral (vía dorsal)',
+    funcion: 'Especialización clara para el movimiento: neuronas selectivas a dirección, velocidad y coherencia, con campos receptivos más extensos que V1, que integran señales locales en un movimiento global. Fuerte contribución magnocelular.',
+    lesion: 'Lesión bilateral → akinetopsia: el entorno se ve como una sucesión de imágenes fijas.',
+    redes: ['como'],
+  },
+  eba: {
+    nombre: 'EBA · área extraestriada del cuerpo', aka: 'Extrastriate Body Area', vista: 'lateral', x: 128, y: 268,
+    lugar: 'Corteza occipitotemporal lateral',
+    funcion: 'Se activa de forma selectiva ante imágenes de cuerpos o partes del cuerpo, incluso sin rostro.',
+    lesion: '—',
+    redes: ['social'],
+  },
+  v4: {
+    nombre: 'V4', aka: 'vía ventral · color y forma', vista: 'lateral', x: 152, y: 294,
+    lugar: 'Corteza occipital ventral (vía ventral)',
+    funcion: 'Región crucial para la percepción consciente del color: combina forma, color y contexto de iluminación y permite la constancia de color. Mayor peso parvocelular/koniocelular.',
+    lesion: 'Lesión de V4 y zonas occipitotemporales próximas → acromatopsia cortical: se pierde la experiencia consciente del color, pero se mantienen agudeza, brillo y formas.',
+    redes: ['que'],
+  },
+  ffa: {
+    nombre: 'FFA · área fusiforme de las caras', aka: 'giro fusiforme · Fusiform Face Area', vista: 'lateral', x: 262, y: 330,
+    lugar: 'Región ventral del lóbulo temporal',
+    funcion: 'Responde con más intensidad a rostros que a cualquier otro estímulo visual, incluso degradados o invertidos: procesamiento holístico de la cara. El giro fusiforme también interviene en la diferenciación figura-fondo dentro de la vía ventral.',
+    lesion: 'Prosopagnosia: no se reconocen rostros familiares aunque se identifiquen objetos.',
+    redes: ['social', 'que'],
+  },
+  sts: {
+    nombre: 'STS · surco temporal superior', aka: 'STS posterior', vista: 'lateral', x: 305, y: 288,
+    lugar: 'Lóbulo temporal, cara lateral',
+    funcion: 'Se activa ante cambios dinámicos de la expresión facial y de la dirección de la mirada (seguimiento de la mirada, integrado con circuitos atencionales). Su parte posterior analiza el movimiento biológico: caminar, gesticular.',
+    lesion: '—',
+    redes: ['social'],
   },
 
   // ---------------- Vista medial ----------------
@@ -170,6 +219,26 @@ export const REGIONES = {
     funcion: 'Estructura relacionada con la memoria que contribuye a la red por defecto.',
     lesion: '—',
     redes: ['dmn'],
+  },  ngl: {
+    nombre: 'NGL · núcleo geniculado lateral', aka: 'tálamo visual', vista: 'medial', x: 232, y: 214, profundo: true,
+    lugar: 'Tálamo',
+    funcion: 'Estación de relevo y filtrado entre la retina y V1. No solo retransmite: participa en la rivalidad binocular. Recodifica la señal de los conos en tres canales oponentes (rojo–verde, azul–amarillo y luminancia).',
+    lesion: '—',
+    redes: ['vision'],
+  },
+  quiasma: {
+    nombre: 'Quiasma óptico', aka: 'cruce de los nervios ópticos', vista: 'medial', x: 425, y: 262,
+    lugar: 'Base del cerebro, donde se unen los dos nervios ópticos',
+    funcion: 'Cruce parcial de fibras: las de la mitad interna (nasal) de cada retina pasan al hemisferio opuesto; las de la mitad externa (temporal) siguen en el mismo lado. Así el campo visual derecho se procesa en el hemisferio izquierdo, y viceversa.',
+    lesion: '—',
+    redes: ['vision'],
+  },
+  amig: {
+    nombre: 'Amígdala', aka: 'lóbulo temporal medial', vista: 'medial', x: 405, y: 302, profundo: true,
+    lugar: 'Cara medial del lóbulo temporal',
+    funcion: 'En la percepción de caras, especialmente sensible a señales emocionales de amenaza o de relevancia afectiva.',
+    lesion: '—',
+    redes: ['social'],
   },
 };
 
@@ -203,6 +272,34 @@ export const RUTAS = {
       { r: 'dlpfc', t: 'Refuerza la regla', d: 'La prefrontal lateral aumenta la ganancia de la regla correcta ("nombra el color").' },
       { r: 'bg', t: 'Compuerta y freno', d: 'Los ganglios basales abren/cierran el paso a la memoria de trabajo y frenan la respuesta inadecuada.' },
       { r: 'tal', t: 'Sincroniza', d: 'El tálamo sincroniza los nodos y los coordina con sistemas sensoriales y motores.' },
+    ],
+  },
+  vision: {
+    titulo: 'Del ojo a la corteza visual',
+    red: 'vision',
+    pasos: [
+      { r: 'quiasma', t: 'Cruce parcial', d: 'Las fibras nasales de cada retina cruzan al hemisferio opuesto; las temporales siguen en su lado. Campo visual derecho → hemisferio izquierdo.' },
+      { r: 'ngl', t: 'Relevo y filtrado', d: 'El núcleo geniculado lateral del tálamo filtra la señal y la recodifica (canales oponentes). Participa en la rivalidad binocular.' },
+      { r: 'v1', t: 'Primera estación cortical', d: 'V1 conserva el mapa retinotópico y extrae rasgos locales: orientación, frecuencia espacial, contraste, movimiento elemental.' },
+    ],
+  },
+  que: {
+    titulo: 'Vía ventral: ¿qué es?',
+    red: 'que',
+    pasos: [
+      { r: 'v1', t: 'Rasgos locales', d: 'V1 detecta bordes y contornos (también de color).' },
+      { r: 'v4', t: 'Color y forma', d: 'V4 combina forma, color e iluminación: constancia de color.' },
+      { r: 'octemp', t: 'Objetos', d: 'El temporal inferior reconoce objetos y formas, con acceso a la memoria visual a largo plazo.' },
+      { r: 'ffa', t: 'Caras', d: 'El área fusiforme responde de forma preferente a los rostros.' },
+    ],
+  },
+  como: {
+    titulo: 'Vía dorsal: ¿dónde está y cómo actúo?',
+    red: 'como',
+    pasos: [
+      { r: 'v1', t: 'Rasgos locales', d: 'La señal magnocelular (rápida, movimiento, periferia) sale de V1.' },
+      { r: 'mt', t: 'Movimiento', d: 'MT/V5 integra el movimiento global: dirección, velocidad y coherencia.' },
+      { r: 'ipl', t: 'Espacio y acción', d: 'El parietal posterior analiza el espacio y guía la acción en tiempo real, de forma rápida y poco consciente.' },
     ],
   },
 };
