@@ -34,6 +34,16 @@
   --sensa: #6B7F1A; --sensa-ink: #46550B; --sensa-tint: #E6ECCD;
   --teoria: #4C51BF; --teoria-ink: #2F338A; --teoria-tint: #DEDFF6;
   --vision: #C23B6B; --vision-ink: #8A2148; --vision-tint: #F6DAE4;
+  /* APM · Percepción (T5) y Memoria (T6–T7) */
+  --audic: #2D6FC0; --audic-ink: #1B4A85; --audic-tint: #D9E6F6;
+  --quimio: #B07400; --quimio-ink: #7A5000; --quimio-tint: #F5E6C8;
+  --somato: #2E8659; --somato-ink: #1A5C3B; --somato-tint: #D5EDE0;
+  --breve: #00838F; --breve-ink: #005A62; --breve-tint: #CCEDEF;
+  --mlp: #6A3FB5; --mlp-ink: #46268A; --mlp-tint: #E5DCF5;
+  --codif: #D2601A; --codif-ink: #93400C; --codif-tint: #F8DFCF;
+  --consol: #7A5A3A; --consol-ink: #523B24; --consol-tint: #EBE1D6;
+  --olvido: #B8325E; --olvido-ink: #80203F; --olvido-tint: #F5D6E1;
+  --recup: #2F7A3A; --recup-ink: #1D5326; --recup-tint: #D6EBD9;
 
   --ok: #2F7D4A; --ok-tint: #D9EEDF;
   --bad: #B23A2A; --bad-tint: #F5D9D3;
@@ -78,6 +88,15 @@
     --sensa: #B5C64A; --sensa-ink: #D8E48E; --sensa-tint: #2A300C;
     --teoria: #8F94F2; --teoria-ink: #C1C4FB; --teoria-tint: #1F2148;
     --vision: #F06E9A; --vision-ink: #F7A9C3; --vision-tint: #3C1424;
+    --audic: #7DB0F0; --audic-ink: #B5D2F8; --audic-tint: #152740;
+    --quimio: #E6AF4A; --quimio-ink: #F2D08E; --quimio-tint: #3A2A08;
+    --somato: #6CCB98; --somato-ink: #A6E3C2; --somato-tint: #123022;
+    --breve: #4FC9D4; --breve-ink: #97E2E8; --breve-tint: #0C3034;
+    --mlp: #AE8BEF; --mlp-ink: #D0BCF7; --mlp-tint: #271A42;
+    --codif: #F29A5E; --codif-ink: #F7C29D; --codif-tint: #3D200C;
+    --consol: #C8A27C; --consol-ink: #E1C9B0; --consol-tint: #2E2216;
+    --olvido: #EE7BA0; --olvido-ink: #F5B3C8; --olvido-tint: #3C1220;
+    --recup: #72C482; --recup-ink: #A9DDB3; --recup-tint: #14301A;
     --ok: #5CC283; --ok-tint: #14301F; --bad: #F0705E; --bad-tint: #3A1913;
     --shadow: 0 1px 0 rgba(0,0,0,.4), 0 10px 30px -14px rgba(0,0,0,.8);
   }
@@ -100,6 +119,15 @@
   --sensa: #B5C64A; --sensa-ink: #D8E48E; --sensa-tint: #2A300C;
   --teoria: #8F94F2; --teoria-ink: #C1C4FB; --teoria-tint: #1F2148;
   --vision: #F06E9A; --vision-ink: #F7A9C3; --vision-tint: #3C1424;
+  --audic: #7DB0F0; --audic-ink: #B5D2F8; --audic-tint: #152740;
+  --quimio: #E6AF4A; --quimio-ink: #F2D08E; --quimio-tint: #3A2A08;
+  --somato: #6CCB98; --somato-ink: #A6E3C2; --somato-tint: #123022;
+  --breve: #4FC9D4; --breve-ink: #97E2E8; --breve-tint: #0C3034;
+  --mlp: #AE8BEF; --mlp-ink: #D0BCF7; --mlp-tint: #271A42;
+  --codif: #F29A5E; --codif-ink: #F7C29D; --codif-tint: #3D200C;
+  --consol: #C8A27C; --consol-ink: #E1C9B0; --consol-tint: #2E2216;
+  --olvido: #EE7BA0; --olvido-ink: #F5B3C8; --olvido-tint: #3C1220;
+  --recup: #72C482; --recup-ink: #A9DDB3; --recup-tint: #14301A;
   --ok: #5CC283; --ok-tint: #14301F; --bad: #F0705E; --bad-tint: #3A1913;
   --shadow: 0 1px 0 rgba(0,0,0,.4), 0 10px 30px -14px rgba(0,0,0,.8);
 }
@@ -117,6 +145,15 @@
 [data-red="sensa"]   { --accent: var(--sensa); --accent-ink: var(--sensa-ink); --accent-tint: var(--sensa-tint); }
 [data-red="teoria"]  { --accent: var(--teoria); --accent-ink: var(--teoria-ink); --accent-tint: var(--teoria-tint); }
 [data-red="vision"]  { --accent: var(--vision); --accent-ink: var(--vision-ink); --accent-tint: var(--vision-tint); }
+[data-red="audic"]   { --accent: var(--audic); --accent-ink: var(--audic-ink); --accent-tint: var(--audic-tint); }
+[data-red="quimio"]  { --accent: var(--quimio); --accent-ink: var(--quimio-ink); --accent-tint: var(--quimio-tint); }
+[data-red="somato"]  { --accent: var(--somato); --accent-ink: var(--somato-ink); --accent-tint: var(--somato-tint); }
+[data-red="breve"]   { --accent: var(--breve); --accent-ink: var(--breve-ink); --accent-tint: var(--breve-tint); }
+[data-red="mlp"]     { --accent: var(--mlp); --accent-ink: var(--mlp-ink); --accent-tint: var(--mlp-tint); }
+[data-red="codif"]   { --accent: var(--codif); --accent-ink: var(--codif-ink); --accent-tint: var(--codif-tint); }
+[data-red="consol"]  { --accent: var(--consol); --accent-ink: var(--consol-ink); --accent-tint: var(--consol-tint); }
+[data-red="olvido"]  { --accent: var(--olvido); --accent-ink: var(--olvido-ink); --accent-tint: var(--olvido-tint); }
+[data-red="recup"]   { --accent: var(--recup); --accent-ink: var(--recup-ink); --accent-tint: var(--recup-tint); }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--top-h) + 16px); }

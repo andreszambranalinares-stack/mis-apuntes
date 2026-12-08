@@ -238,3 +238,10 @@
 /* Tema 4 de APM */
 @keyframes fadeUp { from { opacity: 0; transform: translateY(6px); } }
 @media (prefers-reduced-motion: reduce) { .netchip { animation: none !important; } }
+
+/* Campo de respuesta de los experimentos de memoria */
+.vin { font: 700 1.1rem var(--f-mono); padding: 8px 12px; border-radius: 10px; border: 1.5px solid var(--line-2); background: var(--card); color: var(--ink); min-height: 44px; width: 100%; max-width: 320px; box-sizing: border-box; }
+.vin:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+textarea.vin { font: 600 1rem var(--f-body); max-width: 100%; }
+/* Temas 5–7 de APM: los textos de SVG llevan tamaño en línea; en móvil se agrandan */
+@media (max-width: 640px) { .chart.big.grande, .chart.grande { --svgk: 1.4; } }

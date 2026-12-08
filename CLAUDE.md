@@ -30,7 +30,7 @@ assets/js/viz/index.js     REGISTRO de interactivos (id → módulo)
 assets/js/viz/*.js         interactivos (cerebro, gráficas, juegos, modelos…)
 content/indice.js          REGISTRO del temario (asignaturas → bloques → temas)
 content/atlas.js           regiones cerebrales y redes COMPARTIDAS por todos los temas
-content/<asig>/<bloque>/<tema>/   (apm/b1/t1 · apm/b1/t2 · apm/b1/t3 · apm/b2/t4 · cv/b1/t5)
+content/<asig>/<bloque>/<tema>/   (apm/b1/t1–t3 · apm/b2/t4–t5 · apm/b3/t6–t7 · cv/b1/t5)
     tema.js                metadatos + orden de secciones + referencias
     parte-*.js             secciones (bloques de contenido)
     tarjetas.js            tarjetas de repaso
@@ -55,6 +55,12 @@ Rutas: `#/` · `#/tema/<key>` · `#/tema/<key>/<seccion>` · `#/tarjetas[/<key>[
 | APM Percepción: sensación y psicofísica | `sensa` (oliva) | `red: 'sensa'` |
 | APM Percepción: teorías de la percepción | `teoria` (índigo) | `red: 'teoria'` |
 | APM Percepción: sistema visual | `vision` (rosa frambuesa) | `red: 'vision'` |
+| APM Percepción: audición | `audic` | `red: 'audic'` |
+| APM Percepción: sentidos químicos | `quimio` | `red: 'quimio'` |
+| APM Percepción: somatosensorial | `somato` | `red: 'somato'` |
+| APM Memoria: memorias breves (sensorial, MCP, MT) | `breve` (cian) | `red: 'breve'` |
+| APM Memoria: largo plazo | `mlp` | `red: 'mlp'` |
+| APM Memoria: codificación · consolidación · olvido · recuperación | `codif` · `consol` · `olvido` · `recup` (verde) | Tema 7 |
 Para temas nuevos de otra materia (percepción, memoria…) se pueden añadir tokens en
 `base.css` (`:root` + los dos bloques de modo oscuro) y en el selector `[data-red="…"]`.
 Cada asignatura de `content/indice.js` lleva `colores: [[token, etiqueta]]` para la leyenda
@@ -124,6 +130,21 @@ Cada sección debe terminar con un bloque `esencial`. Usa `trampa` para confusio
   `conos`, `posimagen` (juego), `contrasteColor`, `movimientoMT` (juego), `mirada` (juego), `viasLesion`.
   Conjuntos de `clasifica`: `t4FiguraFondo`, `t4Vias`. Atlas: redes `vision`, `que`, `como`, `social` y
   rutas `vision`, `que`, `como`.
+
+- Otros sentidos (`viz/sentidos.js`, APM Tema 5): `adaptacion` (`props: { modo: 'piel' }`), `oidoViaje`,
+  `membranaBasilar`, `localizacion`, `glomerulos`, `lengua`, `codigoGusto`, `husos`, `viasSomato`, `homunculo`,
+  `dolor`, `exploracion`, `jerarquia`, `prediccion`. Conjuntos de `clasifica`: `t5Adaptacion`, `t5Piel`.
+- Memoria (`viz/memoria.js`, APM Tema 6): `curvaOlvido`, `modeloModal`, `taxonomia`, `sperling`, `span`
+  (`props: { modos: ['directo'|'inverso'|'corsi'], chunk? }`), `posicionSerial`, `baddeley`, `oberauer`, `tbrs`,
+  `capacidad`, `nback`, `espejo`, `priming`. Conjuntos de `clasifica`: `t6Tareas`, `t6Episodica`, `t6Declarativa`.
+- Procesos de memoria (`viz/procesos.js`, APM Tema 7): `cicloMemoria`, `espaciado`, `nivelesJuego`, `dominios`,
+  `generacionJuego`, `tap`, `consolidacionViz`, `reconsolidacionViz`, `sueno`, `brownPeterson`,
+  `interferenciaProactiva`, `interferencia`, `puntaLengua`, `olvidoIntrinseco`, `dosEtapas`, `recordarSaber`,
+  `contexto`, `fuenteJuego`.
+- Atlas (Temas 5–7): redes `auditiva`, `quimio`, `somato`, `dolor`, `memMT`, `memDecl`, `memProc`; rutas `auditiva`,
+  `olfato`, `gusto`, `tacto`, `dolor`, `mt`.
+- En `sentidos.js`, `memoria.js` y `procesos.js` los textos de SVG usan `font-size:calc(Npx * var(--svgk, 1))`:
+  en móvil `--svgk` los agranda (viz.css). Las respuestas escritas usan la clase `.vin`.
 
 Nuevo interactivo: función `export function nombre(el, props) { …; return cleanup }` en
 `assets/js/viz/`, registrarla en `viz/index.js`. Debe: funcionar con toque y teclado, usar

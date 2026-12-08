@@ -268,6 +268,59 @@ export function barras(el, props = {}) {
 
 // ------------------------------------------------------------ Clasificar (juego)
 const CLASIF = {
+  t5Adaptacion: { cats: ['Adaptación lenta', 'Adaptación rápida'], items: [
+    ['Discos de Merkel', 0, 'Mantienen la respuesta mientras dura el estímulo: formas y texturas estáticas.'],
+    ['Corpúsculos de Ruffini', 0, 'Estiramiento sostenido de la piel y tensión prolongada.'],
+    ['Corpúsculos de Meissner', 1, 'Responden sobre todo al inicio y al final del contacto.'],
+    ['Corpúsculos de Pacini', 1, 'Cambios bruscos de presión y vibración de alta frecuencia.'],
+    ['Informar de que sigues sentado en la silla', 0, 'Presencia e intensidad mantenidas: descarga sostenida.'],
+    ['Notar la vibración del móvil', 1, 'Variaciones dinámicas del estímulo.'],
+    ['Detectar que algo se te resbala de la mano', 1, 'Cambios rápidos del contacto: ajuste del agarre.'],
+    ['Saber cuánto aprietas al sostener una maleta un buen rato', 0, 'Fuerza continua: información sostenida.'],
+  ] },
+  t5Piel: { cats: ['Superficial (Meissner o Merkel)', 'Profundo (Pacini o Ruffini)'], items: [
+    ['Dermis papilar, adaptación rápida', 0, 'Meissner: contacto dinámico y vibración de baja frecuencia.'],
+    ['Epidermis y unión dermoepidérmica, adaptación lenta', 0, 'Merkel: formas y texturas estáticas.'],
+    ['Leer un patrón en relieve', 0, 'Merkel, superficial y lento.'],
+    ['Notar que un objeto se desliza sobre la yema', 0, 'Meissner, superficial y rápido.'],
+    ['Vibración de alta frecuencia', 1, 'Pacini, profundo y rápido.'],
+    ['Estiramiento sostenido de la piel', 1, 'Ruffini, profundo y lento.'],
+    ['Un impacto corto sobre la piel', 1, 'Pacini detecta estímulos transitorios.'],
+    ['Sostener un objeto pesado mucho tiempo', 1, 'Ruffini: tensión prolongada, control del agarre.'],
+  ] },
+  // Tema 6 de APM
+  t6Tareas: { cats: ['MCP (mantener)', 'Memoria de trabajo (manipular)'], items: [
+    ['Span simple de dígitos en el mismo orden', 0, 'Mide la capacidad de almacenamiento inmediato.'],
+    ['Repetir dígitos al revés (span inverso)', 1, 'Exige reorganizar la información: ejecutivo central.'],
+    ['Corsi en el mismo orden', 0, 'Versión visoespacial del span simple.'],
+    ['Reading span (leer frases y retener la última palabra)', 1, 'Span complejo: alternar retener y procesar.'],
+    ['Operation span (cálculos + letras)', 1, 'Span complejo: capacidad global de la MT.'],
+    ['Brown–Peterson (trigrama tras contar hacia atrás)', 0, 'Mide la duración de la huella sin repaso subvocal.'],
+    ['2-back con letras', 1, 'Actualización continua.'],
+    ['Recuerdo libre de una lista larga', 0, 'Curva en U: primacía y recencia.'],
+    ['Cambiar solo el segundo valor de una serie', 1, 'Actualización selectiva.'],
+    ['Confusiones entre letras que suenan parecido', 0, 'Estudia el código (fonológico) de la MCP.'],
+  ] },
+  t6Episodica: { cats: ['Episódica', 'Semántica'], items: [
+    ['Lo que cenaste anoche y con quién', 0, 'Suceso concreto con contexto de tiempo y lugar.'],
+    ['Que París es la capital de Francia', 1, 'Conocimiento general, sin recordar cuándo lo aprendiste.'],
+    ['Tu primer día de clase en la universidad', 0, 'Episodio fechado y situado.'],
+    ['El significado de la palabra "metáfora"', 1, 'Conocimiento conceptual.'],
+    ['Dónde aparcaste esta mañana', 0, 'Suceso reciente con contexto.'],
+    ['Que un triángulo tiene tres lados', 1, 'Hecho general.'],
+    ['La conversación que tuviste ayer en el autobús', 0, 'Experiencia personal concreta.'],
+    ['Las reglas del ajedrez', 1, 'Conocimiento general (aunque jugar sea una habilidad).'],
+  ] },
+  t6Declarativa: { cats: ['Declarativa', 'No declarativa'], items: [
+    ['Contar tus últimas vacaciones', 0, 'Episódica: se trae a la conciencia y se verbaliza.'],
+    ['Montar en bici sin pensar en los pasos', 1, 'Procedimental.'],
+    ['Completar antes una palabra que viste hace poco', 1, 'Priming (sistema de representación perceptiva).'],
+    ['Saber la fórmula del área del círculo', 0, 'Semántica.'],
+    ['Parpadear al oír un tono asociado a un soplo de aire', 1, 'Condicionamiento motor (cerebelo).'],
+    ['Dejar de notar el tictac de un reloj', 1, 'Habituación: aprendizaje no asociativo.'],
+    ['Que te guste más una canción solo por haberla oído', 1, 'Efecto de mera exposición.'],
+    ['Recordar dónde naciste', 0, 'Autobiográfica.'],
+  ] },
   // Tema 4 de APM
   t4FiguraFondo: { cats: ['Característica estructural', 'Factor de prominencia'], items: [
     ['Contornos cerrados y definidos', 0, 'Una silueta clara sobre un fondo desenfocado.'],
